@@ -1,5 +1,5 @@
 {
-	"ref": "c4404ccc39596aa6e99a1fe1dc9e56cc3a669865",
+	"ref": "c70c29ddc4639f1dce3541b9553eea840dfc9f57",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -24105,7 +24105,8 @@
 						"kind": "float",
 						"valueRange": {
 							"kind": 0,
-							"min": 0
+							"min": 0,
+							"max": 128
 						}
 					}
 				},
@@ -24117,7 +24118,8 @@
 						"kind": "float",
 						"valueRange": {
 							"kind": 0,
-							"min": 0
+							"min": 0,
+							"max": 128
 						}
 					}
 				},
