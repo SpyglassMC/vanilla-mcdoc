@@ -27,12 +27,12 @@ dispatch minecraft:dispense_behavior[shoot_projectile] to struct ShootProjectile
 	/// Vanilla behavior is `6.0`.
 	///
 	/// Each axis of the movement direction is added by a random number between `0.0` and `0.0172275 * uncertainty`.
-	uncertainty: float @ 0..,
+	uncertainty: float @ 0..128,
 	/// The velocity of the shot. \
 	/// Vanilla behavior is `1.1`.
 	///
 	/// Scales the movement direction after the inaccuracy is added.
-	power: float @ 0..,
+	power: float @ 0..128,
 	sound?: struct DispenseSound {
 		sound: SoundEventRef,
 		volume: FloatProvider<float>,
