@@ -1,5 +1,5 @@
 {
-	"ref": "c70c29ddc4639f1dce3541b9553eea840dfc9f57",
+	"ref": "71d0840f6832eb8070aa817a58b9235dfa305ca5",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -91238,7 +91238,8 @@
 					"key": "playlist_position",
 					"type": {
 						"kind": "int"
-					}
+					},
+					"optional": true
 				}
 			]
 		},
