@@ -1,5 +1,5 @@
 {
-	"ref": "71d0840f6832eb8070aa817a58b9235dfa305ca5",
+	"ref": "591b867d083a3015afd85798c05dcf46ebd9e3ab",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -109273,29 +109273,19 @@
 			"fields": [
 				{
 					"kind": "pair",
-					"desc": "Speed that the player walks at.",
+					"desc": "Speed that the player walks at. Defaults to 0.1.",
 					"key": "walkSpeed",
 					"type": {
-						"kind": "float",
-						"valueRange": {
-							"kind": 0,
-							"min": 0.1,
-							"max": 0.1
-						}
+						"kind": "float"
 					},
 					"optional": true
 				},
 				{
 					"kind": "pair",
-					"desc": "Speed that the player flies at.",
+					"desc": "Speed that the player flies at. Defaults to 0.05.",
 					"key": "flySpeed",
 					"type": {
-						"kind": "float",
-						"valueRange": {
-							"kind": 0,
-							"min": 0.05,
-							"max": 0.05
-						}
+						"kind": "float"
 					},
 					"optional": true
 				},
