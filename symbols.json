@@ -1,5 +1,5 @@
 {
-	"ref": "591b867d083a3015afd85798c05dcf46ebd9e3ab",
+	"ref": "9b28b3ec8ed0fb6df4da819bab14a8639ace774a",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -7583,6 +7583,23 @@
 					"value": "broken"
 				},
 				{
+					"attributes": [
+						{
+							"name": "since",
+							"value": {
+								"kind": "literal",
+								"value": {
+									"kind": "string",
+									"value": "1.20"
+								}
+							}
+						}
+					],
+					"desc": "Used on brushes to determine the current brushing progress.",
+					"identifier": "Brushing",
+					"value": "brushing"
+				},
+				{
 					"desc": "Used on fishing rods to determine if the fishing rod has been cast. If `1`, the fishing rod has been cast.",
 					"identifier": "Cast",
 					"value": "cast"
@@ -7611,6 +7628,33 @@
 					"desc": "Used on items with durability to determine if it is damaged. If 1, the item is damaged. \\\nNote that if an item has the unbreakable tag, this may be `0` while the item has a non-zero `'damage'` tag.",
 					"identifier": "Damaged",
 					"value": "damaged"
+				},
+				{
+					"attributes": [
+						{
+							"name": "since",
+							"value": {
+								"kind": "literal",
+								"value": {
+									"kind": "string",
+									"value": "1.17"
+								}
+							}
+						},
+						{
+							"name": "until",
+							"value": {
+								"kind": "literal",
+								"value": {
+									"kind": "string",
+									"value": "1.21.2"
+								}
+							}
+						}
+					],
+					"desc": "Used on bundles to determine how full the bundle is, expressed in a decimal value between `0` and `1`.",
+					"identifier": "Filled",
+					"value": "filled"
 				},
 				{
 					"desc": "Used on crossbows. If `1`, the crossbow is charged with a firework rocket.",
@@ -133405,7 +133449,19 @@
 			},
 			"shader": {
 				"kind": "reference",
-				"path": "::java::assets::shader::program::ShaderProgram"
+				"path": "::java::assets::shader::program::ShaderProgram",
+				"attributes": [
+					{
+						"name": "until",
+						"value": {
+							"kind": "literal",
+							"value": {
+								"kind": "string",
+								"value": "1.21.5"
+							}
+						}
+					}
+				]
 			},
 			"slot_source": {
 				"kind": "reference",
