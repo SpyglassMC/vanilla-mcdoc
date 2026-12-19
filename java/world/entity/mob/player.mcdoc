@@ -137,9 +137,9 @@ enum(int) Gamemode {
 }
 
 struct Abilities {
-	/// Speed that the player walks at.
+	/// Speed that the player walks at. Defaults to 0.1.
 	walkSpeed?: float,
-	/// Speed that the player flies at.
+	/// Speed that the player flies at. Defaults to 0.05.
 	flySpeed?: float,
 	/// Whether the player can fly.
 	mayfly?: boolean,
