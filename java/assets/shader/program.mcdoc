@@ -1,3 +1,4 @@
+#[until="1.21.5"]
 dispatch minecraft:resource["shader"] to struct ShaderProgram {
 	// The vertex shader, referencing a file ending with `.vsh`.
 	vertex: (

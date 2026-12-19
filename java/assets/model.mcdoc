@@ -116,6 +116,9 @@ enum(string) Predicates {
 	Blocking = "blocking",
 	/// Used on Elytra to determine if broken. If `1`, the Elytra is broken.
 	Broken = "broken",
+	/// Used on brushes to determine the current brushing progress.
+	#[since="1.20"]
+	Brushing = "brushing",
 	/// Used on fishing rods to determine if the fishing rod has been cast. If `1`, the fishing rod has been cast.
 	Cast = "cast",
 	/// Used on crossbows to determine if they are charged with any projectile. If `1`, the crossbow is charged.
@@ -132,6 +135,9 @@ enum(string) Predicates {
 	/// Used on items with durability to determine if it is damaged. If 1, the item is damaged. \
 	/// Note that if an item has the unbreakable tag, this may be `0` while the item has a non-zero `'damage'` tag.
 	Damaged = "damaged",
+	/// Used on bundles to determine how full the bundle is, expressed in a decimal value between `0` and `1`.
+	#[since="1.17"] #[until="1.21.2"]
+	Filled = "filled",
 	/// Used on crossbows. If `1`, the crossbow is charged with a firework rocket.
 	Firework = "firework",
 	/// Used for honey level on bee nests and beehives.
