@@ -1,5 +1,5 @@
 {
-	"ref": "12df3ec5549729c63c4dc234a97e938b63141e51",
+	"ref": "da140414683a7878f517236473aad846929bd1bd",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -28564,7 +28564,19 @@
 					"key": "entity",
 					"type": {
 						"kind": "reference",
-						"path": "::java::data::loot::EntityTarget"
+						"path": "::java::data::loot::EntityTarget",
+						"attributes": [
+							{
+								"name": "suggest",
+								"value": {
+									"kind": "literal",
+									"value": {
+										"kind": "string",
+										"value": "this"
+									}
+								}
+							}
+						]
 					}
 				},
 				{
@@ -28585,7 +28597,19 @@
 					"key": "entity",
 					"type": {
 						"kind": "reference",
-						"path": "::java::data::loot::EntityTarget"
+						"path": "::java::data::loot::EntityTarget",
+						"attributes": [
+							{
+								"name": "suggest",
+								"value": {
+									"kind": "literal",
+									"value": {
+										"kind": "string",
+										"value": "this"
+									}
+								}
+							}
+						]
 					}
 				},
 				{
@@ -32576,7 +32600,19 @@
 					"key": "entity",
 					"type": {
 						"kind": "reference",
-						"path": "::java::data::loot::EntityTarget"
+						"path": "::java::data::loot::EntityTarget",
+						"attributes": [
+							{
+								"name": "suggest",
+								"value": {
+									"kind": "literal",
+									"value": {
+										"kind": "string",
+										"value": "this"
+									}
+								}
+							}
+						]
 					}
 				},
 				{
@@ -36040,6 +36076,16 @@
 												"value": "1.17"
 											}
 										}
+									},
+									{
+										"name": "suggest",
+										"value": {
+											"kind": "literal",
+											"value": {
+												"kind": "int",
+												"value": 1
+											}
+										}
 									}
 								]
 							},
@@ -36056,20 +36102,18 @@
 												"value": "1.17"
 											}
 										}
+									},
+									{
+										"name": "suggest",
+										"value": {
+											"kind": "literal",
+											"value": {
+												"kind": "int",
+												"value": 1
+											}
+										}
 									}
 								]
-							}
-						],
-						"attributes": [
-							{
-								"name": "suggest",
-								"value": {
-									"kind": "literal",
-									"value": {
-										"kind": "int",
-										"value": 1
-									}
-								}
 							}
 						]
 					}
