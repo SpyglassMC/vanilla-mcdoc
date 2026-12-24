@@ -1,5 +1,5 @@
 {
-	"ref": "d38129d1af3c14764ef2b2069f155c8ae9e45f27",
+	"ref": "12df3ec5549729c63c4dc234a97e938b63141e51",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -36058,6 +36058,18 @@
 										}
 									}
 								]
+							}
+						],
+						"attributes": [
+							{
+								"name": "suggest",
+								"value": {
+									"kind": "literal",
+									"value": {
+										"kind": "int",
+										"value": 1
+									}
+								}
 							}
 						]
 					}
@@ -73396,7 +73408,12 @@
 						"valueRange": {
 							"kind": 0,
 							"min": 0
-						}
+						},
+						"attributes": [
+							{
+								"name": "random"
+							}
+						]
 					}
 				},
 				{
@@ -73488,7 +73505,12 @@
 						"valueRange": {
 							"kind": 0,
 							"min": 0
-						}
+						},
+						"attributes": [
+							{
+								"name": "random"
+							}
+						]
 					}
 				},
 				{
