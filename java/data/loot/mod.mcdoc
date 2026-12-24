@@ -96,7 +96,7 @@ type BlockEntityTarget = "block_entity"
 type ItemStackTarget = "tool"
 
 struct LootPool {
-	rolls: (
+	rolls: #[suggest=1] (
 		#[until="1.17"] RandomIntGenerator |
 		#[since="1.17"] IntNumberProviderRef |
 	),
