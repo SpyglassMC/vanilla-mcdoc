@@ -62,12 +62,12 @@ dispatch minecraft:loot_condition[enchantment_active_check] to struct Enchantmen
 }
 
 dispatch minecraft:loot_condition[entity_properties] to struct EntityProperties {
-	entity: EntityTarget,
+	entity: #[suggest="this"] EntityTarget,
 	predicate: EntityPredicate,
 }
 
 dispatch minecraft:loot_condition[entity_scores] to struct EntityScores {
-	entity: EntityTarget,
+	entity: #[suggest="this"] EntityTarget,
 	scores: struct {
 		[#[objective] string]: (
 			#[until="1.17"] RandomValueBounds |

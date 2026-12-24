@@ -314,7 +314,7 @@ dispatch minecraft:loot_function[furnace_smelt] to struct {
 
 dispatch minecraft:loot_function[fill_player_head] to struct FillPlayerHead {
 	/// `this` to use the entity that died or the player that gained the advancement, opened the container, or broke the block.
-	entity: EntityTarget,
+	entity: #[suggest="this"] EntityTarget,
 	...Conditions,
 }
 
