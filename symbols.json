@@ -1,5 +1,5 @@
 {
-	"ref": "9b28b3ec8ed0fb6df4da819bab14a8639ace774a",
+	"ref": "d38129d1af3c14764ef2b2069f155c8ae9e45f27",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -24976,6 +24976,7 @@
 				},
 				{
 					"kind": "pair",
+					"desc": "Particle to show when the explosion is \"small\", \\\ni.e. `radius` < 2 or `block_interaction` is unable to affect blocks.",
 					"key": "small_particle",
 					"type": {
 						"kind": "reference",
@@ -24984,6 +24985,7 @@
 				},
 				{
 					"kind": "pair",
+					"desc": "Particle to show when the explosion is \"large\", \\\ni.e. `radius` ≥ 2 and `block_interaction` is able to affect blocks.",
 					"key": "large_particle",
 					"type": {
 						"kind": "reference",
@@ -25006,6 +25008,7 @@
 				},
 				{
 					"kind": "pair",
+					"desc": "Particle to show when the explosion is \"small\", \\\ni.e. `radius` < 2 or `block_interaction` is unable to affect blocks.",
 					"key": "small_particle",
 					"type": {
 						"kind": "reference",
@@ -25015,6 +25018,7 @@
 				},
 				{
 					"kind": "pair",
+					"desc": "Particle to show when the explosion is \"large\", \\\ni.e. `radius` ≥ 2 and `block_interaction` is able to affect blocks.",
 					"key": "large_particle",
 					"type": {
 						"kind": "reference",
@@ -25367,7 +25371,7 @@
 							}
 						}
 					],
-					"desc": "Drops items as if a mob caused the explosion; `mobExplosionDropDecay` game rule applies.",
+					"desc": "Drops items as if a mob caused the explosion; `mobGriefing` and `mobExplosionDropDecay` game rules apply.",
 					"identifier": "MobOldDoc",
 					"value": "mob"
 				},
@@ -25384,7 +25388,7 @@
 							}
 						}
 					],
-					"desc": "Drops items as if a mob caused the explosion; `mob_explosion_drop_decay` game rule applies.",
+					"desc": "Drops items as if a mob caused the explosion; `mob_griefing` and `mob_explosion_drop_decay` game rules apply.",
 					"identifier": "Mob",
 					"value": "mob"
 				},
@@ -25706,6 +25710,7 @@
 							},
 							{
 								"kind": "pair",
+								"desc": "Particle to show when the explosion is \"small\", \\\ni.e. `radius` < 2 or `block_interaction` is unable to affect blocks.",
 								"key": "small_particle",
 								"type": {
 									"kind": "reference",
@@ -25714,6 +25719,7 @@
 							},
 							{
 								"kind": "pair",
+								"desc": "Particle to show when the explosion is \"large\", \\\ni.e. `radius` ≥ 2 and `block_interaction` is able to affect blocks.",
 								"key": "large_particle",
 								"type": {
 									"kind": "reference",
@@ -25751,6 +25757,7 @@
 							},
 							{
 								"kind": "pair",
+								"desc": "Particle to show when the explosion is \"small\", \\\ni.e. `radius` < 2 or `block_interaction` is unable to affect blocks.",
 								"key": "small_particle",
 								"type": {
 									"kind": "reference",
@@ -25760,6 +25767,7 @@
 							},
 							{
 								"kind": "pair",
+								"desc": "Particle to show when the explosion is \"large\", \\\ni.e. `radius` ≥ 2 and `block_interaction` is able to affect blocks.",
 								"key": "large_particle",
 								"type": {
 									"kind": "reference",
