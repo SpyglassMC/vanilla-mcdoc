@@ -160,12 +160,20 @@ struct ExplodeEntityEffect {
 	block_interaction: BlockInteraction,
 	#[until="26.4"] ...struct {
 		sound: SoundEventRef,
+		/// Particle to show when the explosion is "small", \
+		/// i.e. `radius` < 2 or `block_interaction` is unable to affect blocks.
 		small_particle: Particle,
+		/// Particle to show when the explosion is "large", \
+		/// i.e. `radius` ≥ 2 and `block_interaction` is able to affect blocks.
 		large_particle: Particle,
 	},
 	#[since="26.4"] ...struct {
 		sound?: SoundEventRef,
+		/// Particle to show when the explosion is "small", \
+		/// i.e. `radius` < 2 or `block_interaction` is unable to affect blocks.
 		small_particle?: Particle,
+		/// Particle to show when the explosion is "large", \
+		/// i.e. `radius` ≥ 2 and `block_interaction` is able to affect blocks.
 		large_particle?: Particle,
 	},
 	#[since="1.21.9"]
@@ -181,10 +189,10 @@ enum(string) BlockInteraction {
 	/// Drops items as if a block caused the explosion; `block_explosion_drop_decay` game rule applies.
 	#[since="1.21.11"]
 	Block = "block",
-	/// Drops items as if a mob caused the explosion; `mobExplosionDropDecay` game rule applies.
+	/// Drops items as if a mob caused the explosion; `mobGriefing` and `mobExplosionDropDecay` game rules apply.
 	#[until="1.21.11"]
 	MobOldDoc = "mob",
-	/// Drops items as if a mob caused the explosion; `mob_explosion_drop_decay` game rule applies.
+	/// Drops items as if a mob caused the explosion; `mob_griefing` and `mob_explosion_drop_decay` game rules apply.
 	#[since="1.21.11"]
 	Mob = "mob",
 	/// Drops items as if TNT caused the explosion; `tntExplosionDropDecay` game rule applies.
