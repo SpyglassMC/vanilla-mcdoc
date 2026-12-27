@@ -1,5 +1,5 @@
 {
-	"ref": "189165ad54f6f050384a731a705af659e63b7f72",
+	"ref": "5b43a5c5a874966c0debb2350644e7930dd81ede",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -69968,7 +69968,7 @@
 								"kind": "literal",
 								"value": {
 									"kind": "string",
-									"value": "material_condition"
+									"value": "worldgen/material_condition"
 								}
 							}
 						}
@@ -70347,7 +70347,7 @@
 								"kind": "literal",
 								"value": {
 									"kind": "string",
-									"value": "material_rule"
+									"value": "worldgen/material_rule"
 								}
 							}
 						}
@@ -118203,7 +118203,7 @@
 				"parallelIndices": [
 					{
 						"kind": "static",
-						"value": "moving_piston"
+						"value": "piston"
 					}
 				],
 				"registry": "minecraft:block_entity"
@@ -119665,7 +119665,7 @@
 				"kind": "reference",
 				"path": "::java::world::block::spawner::Spawner"
 			},
-			"moving_piston": {
+			"piston": {
 				"kind": "reference",
 				"path": "::java::world::block::moving_piston::MovingPiston"
 			},
@@ -124668,7 +124668,7 @@
 					"path": "::java::data::enchantment::effect_component::RepairWithXpEnchantmentEffect"
 				}
 			},
-			"smash_damage_per_block_fallen": {
+			"smash_damage_per_fallen_block": {
 				"kind": "list",
 				"item": {
 					"kind": "reference",
