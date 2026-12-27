@@ -1,5 +1,5 @@
 {
-	"ref": "da140414683a7878f517236473aad846929bd1bd",
+	"ref": "189165ad54f6f050384a731a705af659e63b7f72",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -23370,10 +23370,6 @@
 			"kind": "union",
 			"members": [
 				{
-					"kind": "reference",
-					"path": "::java::data::dialog::Dialog"
-				},
-				{
 					"kind": "list",
 					"item": {
 						"kind": "reference",
@@ -23387,33 +23383,6 @@
 								"value": {
 									"kind": "string",
 									"value": "26.3"
-								}
-							}
-						}
-					]
-				},
-				{
-					"kind": "string",
-					"attributes": [
-						{
-							"name": "id",
-							"value": {
-								"kind": "tree",
-								"values": {
-									"registry": {
-										"kind": "literal",
-										"value": {
-											"kind": "string",
-											"value": "dialog"
-										}
-									},
-									"tags": {
-										"kind": "literal",
-										"value": {
-											"kind": "string",
-											"value": "allowed"
-										}
-									}
 								}
 							}
 						}
@@ -23457,6 +23426,37 @@
 							}
 						]
 					}
+				},
+				{
+					"kind": "string",
+					"attributes": [
+						{
+							"name": "id",
+							"value": {
+								"kind": "tree",
+								"values": {
+									"registry": {
+										"kind": "literal",
+										"value": {
+											"kind": "string",
+											"value": "dialog"
+										}
+									},
+									"tags": {
+										"kind": "literal",
+										"value": {
+											"kind": "string",
+											"value": "allowed"
+										}
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"kind": "reference",
+					"path": "::java::data::dialog::Dialog"
 				}
 			]
 		},
@@ -36578,22 +36578,6 @@
 					]
 				},
 				{
-					"kind": "reference",
-					"path": "::java::data::loot::LootTable",
-					"attributes": [
-						{
-							"name": "since",
-							"value": {
-								"kind": "literal",
-								"value": {
-									"kind": "string",
-									"value": "26.3"
-								}
-							}
-						}
-					]
-				},
-				{
 					"kind": "string",
 					"attributes": [
 						{
@@ -36625,6 +36609,22 @@
 											"value": "allowed"
 										}
 									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"kind": "reference",
+					"path": "::java::data::loot::LootTable",
+					"attributes": [
+						{
+							"name": "since",
+							"value": {
+								"kind": "literal",
+								"value": {
+									"kind": "string",
+									"value": "26.3"
 								}
 							}
 						}
@@ -36817,10 +36817,6 @@
 			"kind": "union",
 			"members": [
 				{
-					"kind": "reference",
-					"path": "::java::data::loot::LootTable"
-				},
-				{
 					"kind": "string",
 					"attributes": [
 						{
@@ -36844,6 +36840,10 @@
 							}
 						}
 					]
+				},
+				{
+					"kind": "reference",
+					"path": "::java::data::loot::LootTable"
 				}
 			]
 		},
@@ -37871,6 +37871,10 @@
 			"kind": "union",
 			"members": [
 				{
+					"kind": "reference",
+					"path": "::java::data::number_provider::context_float::ContextFloatProvider"
+				},
+				{
 					"kind": "string",
 					"attributes": [
 						{
@@ -37884,10 +37888,6 @@
 							}
 						}
 					]
-				},
-				{
-					"kind": "reference",
-					"path": "::java::data::number_provider::context_float::ContextFloatProvider"
 				}
 			]
 		},
@@ -38329,6 +38329,10 @@
 			"kind": "union",
 			"members": [
 				{
+					"kind": "reference",
+					"path": "::java::data::number_provider::context_int::ContextIntProvider"
+				},
+				{
 					"kind": "string",
 					"attributes": [
 						{
@@ -38342,10 +38346,6 @@
 							}
 						}
 					]
-				},
-				{
-					"kind": "reference",
-					"path": "::java::data::number_provider::context_int::ContextIntProvider"
 				}
 			]
 		},
@@ -39125,22 +39125,6 @@
 					]
 				},
 				{
-					"kind": "reference",
-					"path": "::java::data::loot::LootCondition",
-					"attributes": [
-						{
-							"name": "since",
-							"value": {
-								"kind": "literal",
-								"value": {
-									"kind": "string",
-									"value": "26.3"
-								}
-							}
-						}
-					]
-				},
-				{
 					"kind": "string",
 					"attributes": [
 						{
@@ -39172,6 +39156,22 @@
 											"value": "allowed"
 										}
 									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"kind": "reference",
+					"path": "::java::data::loot::LootCondition",
+					"attributes": [
+						{
+							"name": "since",
+							"value": {
+								"kind": "literal",
+								"value": {
+									"kind": "string",
+									"value": "26.3"
 								}
 							}
 						}
@@ -39222,10 +39222,6 @@
 			"kind": "union",
 			"members": [
 				{
-					"kind": "reference",
-					"path": "::java::data::predicate::Predicate"
-				},
-				{
 					"kind": "string",
 					"attributes": [
 						{
@@ -39249,6 +39245,10 @@
 							}
 						}
 					]
+				},
+				{
+					"kind": "reference",
+					"path": "::java::data::predicate::Predicate"
 				}
 			]
 		},
@@ -53493,8 +53493,34 @@
 			"kind": "union",
 			"members": [
 				{
-					"kind": "reference",
-					"path": "::java::data::worldgen::carver::ConfiguredCarver"
+					"kind": "list",
+					"item": {
+						"kind": "string",
+						"attributes": [
+							{
+								"name": "id",
+								"value": {
+									"kind": "literal",
+									"value": {
+										"kind": "string",
+										"value": "worldgen/configured_carver"
+									}
+								}
+							}
+						]
+					},
+					"attributes": [
+						{
+							"name": "until",
+							"value": {
+								"kind": "literal",
+								"value": {
+									"kind": "string",
+									"value": "26.3"
+								}
+							}
+						}
+					]
 				},
 				{
 					"kind": "list",
@@ -53555,23 +53581,32 @@
 				{
 					"kind": "list",
 					"item": {
-						"kind": "string",
-						"attributes": [
+						"kind": "union",
+						"members": [
 							{
-								"name": "id",
-								"value": {
-									"kind": "literal",
-									"value": {
-										"kind": "string",
-										"value": "worldgen/configured_carver"
+								"kind": "string",
+								"attributes": [
+									{
+										"name": "id",
+										"value": {
+											"kind": "literal",
+											"value": {
+												"kind": "string",
+												"value": "worldgen/carver"
+											}
+										}
 									}
-								}
+								]
+							},
+							{
+								"kind": "reference",
+								"path": "::java::data::worldgen::carver::ConfiguredCarver"
 							}
 						]
 					},
 					"attributes": [
 						{
-							"name": "until",
+							"name": "since",
 							"value": {
 								"kind": "literal",
 								"value": {
@@ -53620,53 +53655,14 @@
 					]
 				},
 				{
-					"kind": "list",
-					"item": {
-						"kind": "union",
-						"members": [
-							{
-								"kind": "string",
-								"attributes": [
-									{
-										"name": "id",
-										"value": {
-											"kind": "literal",
-											"value": {
-												"kind": "string",
-												"value": "worldgen/carver"
-											}
-										}
-									}
-								]
-							},
-							{
-								"kind": "reference",
-								"path": "::java::data::worldgen::carver::ConfiguredCarver"
-							}
-						]
-					},
-					"attributes": [
-						{
-							"name": "since",
-							"value": {
-								"kind": "literal",
-								"value": {
-									"kind": "string",
-									"value": "26.3"
-								}
-							}
-						}
-					]
+					"kind": "reference",
+					"path": "::java::data::worldgen::carver::ConfiguredCarver"
 				}
 			]
 		},
 		"::java::data::worldgen::carver::CarverRef": {
 			"kind": "union",
 			"members": [
-				{
-					"kind": "reference",
-					"path": "::java::data::worldgen::carver::ConfiguredCarver"
-				},
 				{
 					"kind": "string",
 					"attributes": [
@@ -53716,6 +53712,10 @@
 							}
 						}
 					]
+				},
+				{
+					"kind": "reference",
+					"path": "::java::data::worldgen::carver::ConfiguredCarver"
 				}
 			]
 		},
@@ -54632,6 +54632,10 @@
 			"kind": "union",
 			"members": [
 				{
+					"kind": "reference",
+					"path": "::java::data::worldgen::density_function::DensityFunction"
+				},
+				{
 					"kind": "string",
 					"attributes": [
 						{
@@ -54645,10 +54649,6 @@
 							}
 						}
 					]
-				},
-				{
-					"kind": "reference",
-					"path": "::java::data::worldgen::density_function::DensityFunction"
 				}
 			]
 		},
@@ -55099,7 +55099,19 @@
 				"kind": 0,
 				"min": -1000000,
 				"max": 1000000
-			}
+			},
+			"attributes": [
+				{
+					"name": "suggest",
+					"value": {
+						"kind": "literal",
+						"value": {
+							"kind": "int",
+							"value": 0
+						}
+					}
+				}
+			]
 		},
 		"::java::data::worldgen::density_function::OldBlendedNoise": {
 			"kind": "struct",
