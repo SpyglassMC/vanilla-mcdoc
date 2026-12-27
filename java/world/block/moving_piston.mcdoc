@@ -2,7 +2,7 @@ use ::java::util::block_state::BlockState
 use ::java::util::direction::DirectionByte
 use ::java::util::direction::DirectionInt
 
-dispatch minecraft:block_entity[moving_piston] to struct MovingPiston {
+dispatch minecraft:block_entity[piston] to struct MovingPiston {
 	...super::BlockEntity,
 	/// Moving block represented by the moving piston.
 	blockState?: BlockState,
@@ -18,4 +18,4 @@ dispatch minecraft:block_entity[moving_piston] to struct MovingPiston {
 	source?: boolean,
 }
 
-dispatch minecraft:block[moving_piston] to minecraft:block_entity[moving_piston]
+dispatch minecraft:block[moving_piston] to minecraft:block_entity[piston]

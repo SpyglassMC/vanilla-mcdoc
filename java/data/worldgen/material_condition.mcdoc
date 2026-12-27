@@ -12,7 +12,7 @@ struct MaterialCondition {
 	...minecraft:material_condition[[type]],
 }
 type MaterialConditionRef = (
-	#[since="26.3"] #[id="material_condition"] string |
+	#[since="26.3"] #[id="worldgen/material_condition"] string |
 	MaterialCondition |
 )
 
