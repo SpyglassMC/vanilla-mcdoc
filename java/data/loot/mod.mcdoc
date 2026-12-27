@@ -25,13 +25,13 @@ dispatch minecraft:resource[loot_table] to struct LootTable {
 }
 
 type LootTableRef = (
-	LootTable |
 	#[since="26.3"] #[id="loot_table"] string |
+	LootTable |
 )
 type LootTableListRef = (
 	#[until="26.3"] [LootTable] |
-	#[since="26.3"] LootTable |
 	#[since="26.3"] #[id=(registry="loot_table",tags="allowed")] string |
+	#[since="26.3"] LootTable |
 	#[since="26.3"] [(#[id="loot_table"] string | LootTable)] |
 )
 

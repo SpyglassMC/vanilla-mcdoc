@@ -11,13 +11,10 @@ dispatch minecraft:resource[dialog] to struct Dialog {
 }
 
 type DialogListRef = (
-	Dialog |
 	#[until="26.3"] [Dialog] |
+	[(#[id="dialog"] string | #[since="26.3"] Dialog)] |
 	#[id=(registry="dialog", tags="allowed")] string |
-	[(
-		#[id="dialog"] string |
-		#[since="26.3"] Dialog |
-	)] |
+	Dialog |
 )
 
 struct DialogBase {

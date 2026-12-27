@@ -3,11 +3,11 @@ use super::VerticalAnchor
 use super::dimension::biome_source::NoiseParameters
 
 type DensityFunctionRef = (
-	#[id="worldgen/density_function"] string |
 	DensityFunction |
+	#[id="worldgen/density_function"] string |
 )
 
-type NoiseRange = float @ -1000000..1000000
+type NoiseRange = #[suggest=0] float @ -1000000..1000000
 
 type NoiseParametersRef = (#[id="worldgen/noise"] string | NoiseParameters)
 

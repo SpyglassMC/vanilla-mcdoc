@@ -8,10 +8,7 @@ dispatch minecraft:resource[item_modifier] to ItemModifierRoot
 type ItemModifier = (
 	LootFunction |
 	#[since="26.3"] #[id=(registry="item_modifier",tags="allowed")] string |
-	[(
-		#[since="26.3"] #[id="item_modifier"] string |
-		LootFunction |
-	)] |
+	[(#[since="26.3"] #[id="item_modifier"] string | LootFunction)] |
 )
 type ItemModifierRoot = (
 	#[until="26.3"] ItemModifier |

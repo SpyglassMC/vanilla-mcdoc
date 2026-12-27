@@ -8,12 +8,12 @@ type Predicate = (
 )
 
 type PredicateRef = (
-	Predicate |
 	#[since="26.3"] #[id="predicate"] string |
+	Predicate |
 )
 type PredicateListRef = (
 	#[until="26.3"] [LootCondition] |
-	#[since="26.3"] LootCondition |
 	#[since="26.3"] #[id=(registry="predicate",tags="allowed")] string |
+	#[since="26.3"] LootCondition |
 	#[since="26.3"] [(#[id="predicate"] string | LootCondition)] |
 )
