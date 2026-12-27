@@ -459,7 +459,7 @@ dispatch minecraft:data_component[fire_resistant] to struct {}
 
 dispatch minecraft:data_component[fireworks] to struct Fireworks {
 	explosions?: [Explosion] @ 0..256,
-	flight_duration?: byte
+	flight_duration?: (#[canonical] byte | int @ 0..255)
 }
 
 dispatch minecraft:data_component[firework_explosion] to struct Explosion {

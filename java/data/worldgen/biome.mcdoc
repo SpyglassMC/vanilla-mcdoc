@@ -124,12 +124,12 @@ struct BiomeEffects {
 		sound: SoundEventRef,
 		tick_delay: int,
 		block_search_extent: int,
-		offset: float,
+		offset: double,
 	},
 	#[until="1.21.11"]
 	additions_sound?: struct BiomeSoundAdditions {
 		sound: SoundEventRef,
-		tick_chance: float @ 0..1,
+		tick_chance: double,
 	},
 	#[until="1.21.11"]
 	music?: (

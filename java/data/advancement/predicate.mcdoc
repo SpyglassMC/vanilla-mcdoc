@@ -89,9 +89,9 @@ struct FluidPredicate {
 
 struct LocationPredicate {
 	position?: struct LocationPredicatePosition {
-		x?: MinMaxBounds<float>,
-		y?: MinMaxBounds<float>,
-		z?: MinMaxBounds<float>,
+		x?: MinMaxBounds<double>,
+		y?: MinMaxBounds<double>,
+		z?: MinMaxBounds<double>,
 	},
 	#[until="1.20.5"]
 	biome?: (
@@ -125,13 +125,13 @@ struct LocationPredicate {
 }
 
 struct MovementPredicate {
-	x?: MinMaxBounds<float>,
-	y?: MinMaxBounds<float>,
-	z?: MinMaxBounds<float>,
-	speed?: MinMaxBounds<float>,
-	horizontal_speed?: MinMaxBounds<float>,
-	vertical_speed?: MinMaxBounds<float>,
-	fall_distance?: MinMaxBounds<float>,
+	x?: MinMaxBounds<double>,
+	y?: MinMaxBounds<double>,
+	z?: MinMaxBounds<double>,
+	speed?: MinMaxBounds<double>,
+	horizontal_speed?: MinMaxBounds<double>,
+	vertical_speed?: MinMaxBounds<double>,
+	fall_distance?: MinMaxBounds<double>,
 }
 
 type EntityPredicate = (
@@ -522,11 +522,11 @@ dispatch minecraft:entity_sub_predicate[wolf] to struct WolfPredicate {
 }
 
 struct DistancePredicate {
-	x?: MinMaxBounds<float>,
-	y?: MinMaxBounds<float>,
-	z?: MinMaxBounds<float>,
-	absolute?: MinMaxBounds<float>,
-	horizontal?: MinMaxBounds<float>,
+	x?: MinMaxBounds<double>,
+	y?: MinMaxBounds<double>,
+	z?: MinMaxBounds<double>,
+	absolute?: MinMaxBounds<double>,
+	horizontal?: MinMaxBounds<double>,
 }
 
 enum(string) GameMode {
@@ -561,9 +561,9 @@ struct MobEffectPredicate {
 
 struct DamagePredicate {
 	/// Amount of incoming damage before damage reduction.
-	dealt?: MinMaxBounds<float>,
+	dealt?: MinMaxBounds<double>,
 	/// Amount of incoming damage after damage reduction.
-	taken?: MinMaxBounds<float>,
+	taken?: MinMaxBounds<double>,
 	/// Whether the damage was successfully blocked.
 	blocked?: boolean,
 	/// Source of the damage (eg: a skeleton shooting an arrow or player igniting tnt).

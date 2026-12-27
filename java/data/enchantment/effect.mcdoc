@@ -89,10 +89,10 @@ dispatch minecraft:location_based_effect[apply_exhaustion] to ApplyExhaustionEnt
 struct ApplyImpulseEntityEffect {
 	/// Impulse direction in local coordinates (the same used by `tp @s ^ ^ ^`). \
 	/// `[left, upward, forward]`
-	direction: [float] @ 3,
+	direction: [double] @ 3,
 	/// The multipler to apply to the computed impulse direction. \
 	/// `[x, y, z]`
-	coordinate_scale: [float] @ 3,
+	coordinate_scale: [double] @ 3,
 	/// The scale of the impulse.
 	magnitude: LevelBasedValue,
 }
@@ -288,7 +288,7 @@ struct SpawnParticlesEntityEffect {
 	vertical_position: ParticlePosition,
 	horizontal_velocity: ParticleVelocity,
 	vertical_velocity: ParticleVelocity,
-	speed?: float
+	speed?: FloatProvider<float>
 }
 
 dispatch minecraft:entity_effect[spawn_particles] to SpawnParticlesEntityEffect
@@ -315,7 +315,7 @@ dispatch mcdoc:particle_position_scale[entity_position] to 1f
 
 struct ParticleVelocity {
 	/// Defaults to 0.
-	base?: float,
+	base?: FloatProvider<float>,
 	/// Scale factor applied to the given axis (`1` adds the velocity of the entity to the spawned particles). Defaults to 0.
 	movement_scale?: float,
 }
