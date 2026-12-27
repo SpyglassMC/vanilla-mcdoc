@@ -221,7 +221,7 @@ dispatch minecraft:effect_component[repair_with_xp] to [struct RepairWithXpEncha
 }]
 
 /// Amount of damage caused by a Mace's smash attack per block fallen.
-dispatch minecraft:effect_component[smash_damage_per_block_fallen] to [struct SmashDamagePerBlockFallenEnchantmentEffect {
+dispatch minecraft:effect_component[smash_damage_per_fallen_block] to [struct SmashDamagePerBlockFallenEnchantmentEffect {
 	/// Predicate context: Damage Parameters.
 	requirements?: Predicate,
 	/// Amount of damage dealt per block fallen.

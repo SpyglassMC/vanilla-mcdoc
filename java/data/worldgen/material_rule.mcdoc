@@ -13,7 +13,7 @@ struct MaterialRule {
 	...minecraft:material_rule[[type]],
 }
 type MaterialRuleRef = (
-	#[since="26.3"] #[id="material_rule"] string |
+	#[since="26.3"] #[id="worldgen/material_rule"] string |
 	MaterialRule |
 )
 
