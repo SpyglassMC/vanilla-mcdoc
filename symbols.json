@@ -1,5 +1,5 @@
 {
-	"ref": "5b43a5c5a874966c0debb2350644e7930dd81ede",
+	"ref": "61042a9237847baf8ca322ef709183cecc58304f",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -76815,118 +76815,11 @@
 					"kind": "pair",
 					"key": "pack",
 					"type": {
-						"kind": "struct",
-						"fields": [
+						"kind": "reference",
+						"path": "::java::pack::PackMetadata",
+						"attributes": [
 							{
-								"kind": "pair",
-								"key": "description",
-								"type": {
-									"kind": "reference",
-									"path": "::java::util::text::Text"
-								}
-							},
-							{
-								"kind": "pair",
-								"desc": "Optional since 1.21.9. Define it if you want older versions to recognize your pack with\na “made for a newer version” warning message.\n\nBecause of backwards compatibility, only the main pack format can\nbe used here. Minor formats can only be specified in min and max format.",
-								"key": "pack_format",
-								"type": {
-									"kind": "int",
-									"attributes": [
-										{
-											"name": "pack_format"
-										}
-									]
-								},
-								"optional": true
-							},
-							{
-								"kind": "pair",
-								"attributes": [
-									{
-										"name": "since",
-										"value": {
-											"kind": "literal",
-											"value": {
-												"kind": "string",
-												"value": "1.20.2"
-											}
-										}
-									}
-								],
-								"desc": "Must not be specified in case min_format indicates a format version for 1.21.9 and\nlater.",
-								"key": "supported_formats",
-								"type": {
-									"kind": "concrete",
-									"child": {
-										"kind": "reference",
-										"path": "::java::util::InclusiveRange"
-									},
-									"typeArgs": [
-										{
-											"kind": "int",
-											"attributes": [
-												{
-													"name": "pack_format"
-												}
-											]
-										}
-									]
-								},
-								"optional": true
-							},
-							{
-								"kind": "pair",
-								"attributes": [
-									{
-										"name": "since",
-										"value": {
-											"kind": "literal",
-											"value": {
-												"kind": "string",
-												"value": "1.21.9"
-											}
-										}
-									}
-								],
-								"desc": "The minimun format that is supported. To specify a minor version, use a list of two\nintegers.",
-								"key": "min_format",
-								"type": {
-									"kind": "reference",
-									"path": "::java::pack::PackFormat",
-									"attributes": [
-										{
-											"name": "pack_format"
-										}
-									]
-								},
-								"optional": true
-							},
-							{
-								"kind": "pair",
-								"attributes": [
-									{
-										"name": "since",
-										"value": {
-											"kind": "literal",
-											"value": {
-												"kind": "string",
-												"value": "1.21.9"
-											}
-										}
-									}
-								],
-								"desc": "The maximum format that is supported. To specify a minor version, use a list of two\nintegers.",
-								"key": "max_format",
-								"type": {
-									"kind": "reference",
-									"path": "::java::pack::PackFormat",
-									"attributes": [
-										{
-											"name": "pack_format"
-										}
-									]
-								},
-								"optional": true
+								"name": "pack_metadata"
 							}
 						]
 					}
@@ -76996,7 +76889,7 @@
 				},
 				{
 					"kind": "pair",
-					"desc": "Only used by resource pack. \\\nAdds additional languages to the language menu.",
+					"desc": "Only used by resource packs. \\\nAdds additional languages to the language menu.",
 					"key": "language",
 					"type": {
 						"kind": "reference",
@@ -77006,7 +76899,78 @@
 				}
 			]
 		},
-		"::java::pack::PackBase": {
+		"::java::pack::PackFeatures": {
+			"kind": "struct",
+			"fields": [
+				{
+					"kind": "pair",
+					"key": "enabled",
+					"type": {
+						"kind": "list",
+						"item": {
+							"kind": "reference",
+							"path": "::java::pack::FeatureFlag",
+							"attributes": [
+								{
+									"name": "id"
+								}
+							]
+						}
+					}
+				}
+			]
+		},
+		"::java::pack::PackFilter": {
+			"kind": "struct",
+			"fields": [
+				{
+					"kind": "pair",
+					"key": "block",
+					"type": {
+						"kind": "list",
+						"item": {
+							"kind": "reference",
+							"path": "::java::pack::BlockPattern"
+						}
+					}
+				}
+			]
+		},
+		"::java::pack::PackFormat": {
+			"kind": "union",
+			"members": [
+				{
+					"kind": "int"
+				},
+				{
+					"kind": "list",
+					"item": {
+						"kind": "int"
+					},
+					"lengthRange": {
+						"kind": 0,
+						"min": 1,
+						"max": 1
+					}
+				},
+				{
+					"kind": "tuple",
+					"items": [
+						{
+							"kind": "int"
+						},
+						{
+							"kind": "int",
+							"valueRange": {
+								"kind": 0,
+								"min": 0
+							}
+						}
+					]
+				}
+			]
+		},
+		"::java::pack::PackMetadata": {
 			"kind": "struct",
 			"fields": [
 				{
@@ -77119,77 +77083,6 @@
 						]
 					},
 					"optional": true
-				}
-			]
-		},
-		"::java::pack::PackFeatures": {
-			"kind": "struct",
-			"fields": [
-				{
-					"kind": "pair",
-					"key": "enabled",
-					"type": {
-						"kind": "list",
-						"item": {
-							"kind": "reference",
-							"path": "::java::pack::FeatureFlag",
-							"attributes": [
-								{
-									"name": "id"
-								}
-							]
-						}
-					}
-				}
-			]
-		},
-		"::java::pack::PackFilter": {
-			"kind": "struct",
-			"fields": [
-				{
-					"kind": "pair",
-					"key": "block",
-					"type": {
-						"kind": "list",
-						"item": {
-							"kind": "reference",
-							"path": "::java::pack::BlockPattern"
-						}
-					}
-				}
-			]
-		},
-		"::java::pack::PackFormat": {
-			"kind": "union",
-			"members": [
-				{
-					"kind": "int"
-				},
-				{
-					"kind": "list",
-					"item": {
-						"kind": "int"
-					},
-					"lengthRange": {
-						"kind": 0,
-						"min": 1,
-						"max": 1
-					}
-				},
-				{
-					"kind": "tuple",
-					"items": [
-						{
-							"kind": "int"
-						},
-						{
-							"kind": "int",
-							"valueRange": {
-								"kind": 0,
-								"min": 0
-							}
-						}
-					]
 				}
 			]
 		},
