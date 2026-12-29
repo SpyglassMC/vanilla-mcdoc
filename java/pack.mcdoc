@@ -24,16 +24,13 @@ struct PackMetadata {
 	pack_format?: #[pack_format] int,
 	/// Must not be specified in case min_format indicates a format version for 1.21.9 and
 	/// later.
-	#[since="1.20.2"]
 	supported_formats?: InclusiveRange<#[pack_format] int>,
 	/// The minimun format that is supported. To specify a minor version, use a list of two
 	/// integers.
-	#[since="1.21.9"]
-	min_format?: #[pack_format] PackFormat,
+	min_format?: PackFormat,
 	/// The maximum format that is supported. To specify a minor version, use a list of two
 	/// integers.
-	#[since="1.21.9"]
-	max_format?: #[pack_format] PackFormat,
+	max_format?: PackFormat,
 }
 
 struct PackFilter {
@@ -67,8 +64,8 @@ struct PackOverlays {
 struct PackOverlay {
 	directory: string @ 1..,
 	formats?: InclusiveRange<#[pack_format] int>,
-	min_format?: #[pack_format] PackFormat,
-	max_format?: #[pack_format] PackFormat,
+	min_format?: PackFormat,
+	max_format?: PackFormat,
 }
 
 struct Languages {
@@ -86,4 +83,8 @@ struct LanguageInfo {
 	bidirectional?: boolean,
 }
 
-type PackFormat = (int | [int] @ 1 | [int, int @ 0..])
+type PackFormat = (
+	#[pack_formar] int |
+	[#[pack_format] int] @ 1 |
+	[#[pack_format] int, int @ 0..] |
+)
