@@ -1,5 +1,5 @@
 {
-	"ref": "0400527e346f0c67e68f7b35669fd01cb3cf2697",
+	"ref": "f1b792ddab41b5dc8e775b19c61c892b33241ff5",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -76943,7 +76943,7 @@
 					"kind": "int",
 					"attributes": [
 						{
-							"name": "pack_formar"
+							"name": "pack_format"
 						}
 					]
 				},
