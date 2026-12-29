@@ -84,7 +84,7 @@ struct LanguageInfo {
 }
 
 type PackFormat = (
-	#[pack_formar] int |
+	#[pack_format] int |
 	[#[pack_format] int] @ 1 |
 	[#[pack_format] int, int @ 0..] |
 )
