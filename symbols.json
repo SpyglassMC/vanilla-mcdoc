@@ -1,5 +1,5 @@
 {
-	"ref": "61042a9237847baf8ca322ef709183cecc58304f",
+	"ref": "0400527e346f0c67e68f7b35669fd01cb3cf2697",
 	"mcdoc": {
 		"::java::assets::atlas::Atlas": {
 			"kind": "struct",
@@ -76940,12 +76940,22 @@
 			"kind": "union",
 			"members": [
 				{
-					"kind": "int"
+					"kind": "int",
+					"attributes": [
+						{
+							"name": "pack_formar"
+						}
+					]
 				},
 				{
 					"kind": "list",
 					"item": {
-						"kind": "int"
+						"kind": "int",
+						"attributes": [
+							{
+								"name": "pack_format"
+							}
+						]
 					},
 					"lengthRange": {
 						"kind": 0,
@@ -76957,7 +76967,12 @@
 					"kind": "tuple",
 					"items": [
 						{
-							"kind": "int"
+							"kind": "int",
+							"attributes": [
+								{
+									"name": "pack_format"
+								}
+							]
 						},
 						{
 							"kind": "int",
@@ -76997,18 +77012,6 @@
 				},
 				{
 					"kind": "pair",
-					"attributes": [
-						{
-							"name": "since",
-							"value": {
-								"kind": "literal",
-								"value": {
-									"kind": "string",
-									"value": "1.20.2"
-								}
-							}
-						}
-					],
 					"desc": "Must not be specified in case min_format indicates a format version for 1.21.9 and\nlater.",
 					"key": "supported_formats",
 					"type": {
@@ -77032,55 +77035,21 @@
 				},
 				{
 					"kind": "pair",
-					"attributes": [
-						{
-							"name": "since",
-							"value": {
-								"kind": "literal",
-								"value": {
-									"kind": "string",
-									"value": "1.21.9"
-								}
-							}
-						}
-					],
 					"desc": "The minimun format that is supported. To specify a minor version, use a list of two\nintegers.",
 					"key": "min_format",
 					"type": {
 						"kind": "reference",
-						"path": "::java::pack::PackFormat",
-						"attributes": [
-							{
-								"name": "pack_format"
-							}
-						]
+						"path": "::java::pack::PackFormat"
 					},
 					"optional": true
 				},
 				{
 					"kind": "pair",
-					"attributes": [
-						{
-							"name": "since",
-							"value": {
-								"kind": "literal",
-								"value": {
-									"kind": "string",
-									"value": "1.21.9"
-								}
-							}
-						}
-					],
 					"desc": "The maximum format that is supported. To specify a minor version, use a list of two\nintegers.",
 					"key": "max_format",
 					"type": {
 						"kind": "reference",
-						"path": "::java::pack::PackFormat",
-						"attributes": [
-							{
-								"name": "pack_format"
-							}
-						]
+						"path": "::java::pack::PackFormat"
 					},
 					"optional": true
 				}
@@ -77127,12 +77096,7 @@
 					"key": "min_format",
 					"type": {
 						"kind": "reference",
-						"path": "::java::pack::PackFormat",
-						"attributes": [
-							{
-								"name": "pack_format"
-							}
-						]
+						"path": "::java::pack::PackFormat"
 					},
 					"optional": true
 				},
@@ -77141,12 +77105,7 @@
 					"key": "max_format",
 					"type": {
 						"kind": "reference",
-						"path": "::java::pack::PackFormat",
-						"attributes": [
-							{
-								"name": "pack_format"
-							}
-						]
+						"path": "::java::pack::PackFormat"
 					},
 					"optional": true
 				}
