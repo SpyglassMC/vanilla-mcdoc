@@ -4,8 +4,8 @@ use ::java::util::direction::DirectionByte
 
 dispatch minecraft:entity[shulker] to struct Shulker {
 	...super::MobBase,
-	/// Whether it is peeking.
-	Peek?: boolean,
+	/// How far the shulker is peeking (0 = closed).
+	Peek?: byte,
 	/// Which face it is attached to.
 	AttachFace?: DirectionByte,
 	Color?: (DyeColorByte | ShulkerColor),

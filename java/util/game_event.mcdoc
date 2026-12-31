@@ -15,7 +15,7 @@ struct ReceivingEvent {
 	/// Distance in blocks to the source
 	distance: float @ 0..,
 	/// Origin of the event
-	pos: [float] @ 3,
+	pos: [double] @ 3,
 	/// UUID of the source entity of the event, if one exists
 	source?: #[uuid] [int] @ 4,
 	/// UUID of the owner of the projectile, if one exists

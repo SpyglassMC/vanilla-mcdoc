@@ -28,7 +28,7 @@ struct TypedBlockStateProvider {
 dispatch minecraft:block_state_provider[%none] to ()
 
 struct BaseNoiseProvider {
-	seed: #[random] int,
+	seed: #[random] long,
 	noise: NoiseParameters,
 	scale: float @ 0..,
 }

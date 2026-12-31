@@ -32,5 +32,5 @@ dispatch minecraft:entity[small_fireball] to struct FireballBase {
 dispatch minecraft:entity[fireball] to struct LargeFireball {
 	...FireballBase,
 	/// Explosion radius.
-	ExplosionPower?: int,
+	ExplosionPower?: byte,
 }

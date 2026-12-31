@@ -219,7 +219,7 @@ dispatch minecraft:loot_function[exploration_map] to struct ExplorationMap {
 		decoration?: #[id="map_decoration_type"] string,
 	},
 	/// Defaults to 2.
-	zoom?: int,
+	zoom?: byte,
 	/// The size, in chunks, of the area to search for structures.
 	/// The area checked is square, not circular.
 	/// Radius `0` causes only the current chunk to be searched, radius `1` causes the current chunk and eight adjacent chunks to be searched, and so on.

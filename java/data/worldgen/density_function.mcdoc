@@ -180,8 +180,8 @@ dispatch minecraft:density_function[lerp] to struct Lerp {
 
 dispatch minecraft:density_function[noise] to struct Noise {
 	noise: NoiseParametersRef,
-	xz_scale: float,
-	y_scale: float,
+	xz_scale: double,
+	y_scale: double,
 	#[since="26.3"] ...struct {
 		/// Defaults to constant 0.
 		shift_x?: DensityFunctionRef,
@@ -194,11 +194,11 @@ dispatch minecraft:density_function[noise] to struct Noise {
 
 #[since="1.19"]
 dispatch minecraft:density_function[old_blended_noise] to struct OldBlendedNoise {
-	xz_scale: float,
-	y_scale: float,
-	xz_factor: float,
-	y_factor: float,
-	smear_scale_multiplier: float @ 1..8,
+	xz_scale: double @ 0.001..1000,
+	y_scale: double @ 0.001..1000,
+	xz_factor: double @ 0.001..1000,
+	y_factor: double @ 0.001..1000,
+	smear_scale_multiplier: double @ 1..8,
 }
 
 #[since="26.3"]
